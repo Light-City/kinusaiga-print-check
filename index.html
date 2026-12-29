@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinusaiga Print Check · 25 mm test square &amp; pattern size calculator</title>
+  <meta name="description" content="Print a 25 mm square and 100 mm ruler on A4 or US Letter. Check your printer scale and see how small fabric details change when you resize a kinusaiga pattern.">
+  <link rel="canonical" href="https://light-city.github.io/kinusaiga-print-check/">
+  <meta property="og:title" content="Kinusaiga Print Check">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Test your printer with a 25 mm square. See how wide a tiny fabric detail will be at a new board size.">
+  <meta property="og:url" content="https://light-city.github.io/kinusaiga-print-check/">
+  <meta property="og:image" content="https://light-city.github.io/kinusaiga-print-check/preview.png">
+  <meta property="og:image:alt" content="Print check with a cat-eye detail on two sizes of fabric board">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="check.js"></script>
+  <script defer src="ui.js"></script>
+</head>
+<body>
+<header>
+  <strong><img width="30" height="30" src="mark.svg" alt="">Kinusaiga Print Check</strong>
+  <a href="https://github.com/Light-City/kinusaiga-print-check">Source code ↗</a>
+</header>
+<main>
+  <div class="intro">
+    <div>
+      <p class="tag">Fabric workshop &nbsp; / &nbsp; Print setup</p>
+      <h1>Check the scale<br>before you <em>cut.</em></h1>
+      <p>Will a small eye or a narrow leaf be wide enough to tuck? Start with a single test sheet and a ruler.</p>
+      <div class="links">
+        <a href="print/print-check-a4.pdf" download>A4 PDF <span>↓</span></a>
+        <a href="print/print-check-letter.pdf" download>US Letter PDF <span>↓</span></a>
+      </div>
+      <small>One page each &nbsp;·&nbsp; 25 mm square &nbsp;·&nbsp; 100 mm ruler</small>
+    </div>
+    <figure>
+      <img width="480" height="336" src="sample.svg" alt="Two curved fabric swatches illustrate how a narrow section widens when the board grows from 180 to 320 mm.">
+      <figcaption>Illustration only. Measure the printed sheet.</figcaption>
+    </figure>
+  </div>
+  <noscript>The PDFs work without JavaScript. Turn it on for the calculators, or see the formulas below.</noscript>
+  <section aria-labelledby="measure">
+    <div>
+      <p class="tag">01 &nbsp; / &nbsp; With a ruler</p>
+      <h2 id="measure">Did the printer shrink it?</h2>
+      <p>Print the PDF at <strong>Actual size (100%)</strong>. Switch off “Fit to page”. Measure the width and height of the square from the middle of each line.</p>
+      <p class="note">The target is 25 mm on both axes. A one-inch square is slightly larger at 25.4 mm.</p>
+    </div>
+    <div class="panel">
+      <div class="fields">
+        <label>Width (mm)<input id="wide" type="number" inputmode="decimal" min="10" max="50" step="any" placeholder="25"></label>
+        <label>Height (mm)<input id="high" type="number" inputmode="decimal" min="10" max="50" step="any" placeholder="25"></label>
+      </div>
+      <output id="printer" for="wide high" aria-live="polite">Enter both measurements to check the scale.</output>
+      <button type="button" id="try">Try a 24 × 24 mm print</button>
+      <button type="button" id="clear">Clear</button>
+    </div>
+  </section>
+  <section aria-labelledby="detail">
+    <div>
+      <p class="tag">02 &nbsp; / &nbsp; Before cutting</p>
+      <h2 id="detail">Will that detail fit?</h2>
+      <p>Measure a narrow part of your pattern between the groove lines. Enter the old and new lengths of the same board edge. Keep the crop and proportions fixed.</p>
+      <p class="note">Leave out the extra fabric tucked into the grooves. Add that margin separately after resizing.</p>
+    </div>
+    <div class="panel">
+      <div class="fields trio">
+        <label>Old edge (mm)<input id="before" type="number" inputmode="decimal" min="1" max="5000" step="any" value="180"></label>
+        <label>Detail (mm)<input id="piece" type="number" inputmode="decimal" min=".01" max="5000" step="any" value="4.69"></label>
+        <label>New edge (mm)<input id="after" type="number" inputmode="decimal" min="1" max="5000" step="any" value="320"></label>
+      </div>
+      <output id="scale" for="before piece after" aria-live="polite">4.69 × 320 ÷ 180 ≈ 8.34 mm</output>
+      <button type="button" id="reset">Reset to the cat-eye example</button>
+    </div>
+  </section>
+  <aside>
+    <div class="tag">Try it on scraps</div>
+    <h2>Keep the eyes. Simplify the ear.</h2>
+    <p>Open the <a href="https://kinumaker.com/guides/kinusaiga-pattern-from-photo/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=print_check&amp;utm_content=cat">numbered cat pattern at KinuMaker</a> and switch to Numbers. The eyes are pieces 14 and 15 in the original. Try a single eye on spare foam. If the curve is tricky, increase the board size or try a thinner scrap. For comparison, merge the sliver in the ear (9) into 8 and use Undo. The numbers change after merging.</p>
+    <p>For a first project, you can also use <a href="https://kinumaker.com/patterns/one-page/?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=print_check&amp;utm_content=sheets">one-page practice patterns</a>.</p>
+  </aside>
+  <details>
+    <summary>How the measurements work</summary>
+    <p>Each measured side divided by 25 mm gives its print scale. For example, 24 ÷ 25 = 96%. We flag differences over 0.25 mm from the target or between axes. This 1% threshold is a guide. Use the full 100 mm line to check a longer span and test your actual pattern too.</p>
+    <p>New detail width = old width × new edge ÷ old edge. The widths on the sheet are examples for a scrap test. The best width depends on your foam, fabric and tools.</p>
+  </details>
+</main>
+<footer><span>Built by Light-City for KinuMaker</span><span>Calculations stay in your browser.</span></footer>
+</body>
+</html>

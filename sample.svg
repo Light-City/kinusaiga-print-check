@@ -1,0 +1,28 @@
+<svg viewBox="0 0 480 336" width="480" height="336" xmlns="http://www.w3.org/2000/svg">
+<title>Increasing the size of a fabric detail</title>
+<defs>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#d9dfd0" fill="none" stroke-width=".85"/></pattern>
+  <pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M.5 5V0M3 0V5" stroke="#faf4e4" opacity=".17"/><path d="M0 4H5" stroke="#2b2115" opacity=".13"/></pattern>
+  <g id="sample">
+    <path id="base" d="M-49-58H43L55-45V46L45 56H-52L-59 44V-47Z" fill="#194b46"/>
+    <path d="M-59-47L-49-58H-10Q-8-12 52 28L55 46L45 56H-52L-59 44Z" fill="#c24e2f"/>
+    <path d="M-59 44V-20Q-28 14 0 32L45 56H-52Z" fill="#f3dec3"/>
+    <path d="M-45-9Q-8-42 44-8Q15 31-45-9Z" fill="#ffbf45"/>
+    <path d="M-12-22Q-11-8-2 1Q7-4 8-21Z" fill="#143b37"/>
+    <path d="M-49-58H43L55-45V46L45 56H-52L-59 44V-47Z" fill="url(#weave)"/>
+    <path d="M-46-53H41L50-43V44L43 51H-49L-54 42V-45Z" fill="none" stroke="#fff4d7" stroke-width="1" stroke-dasharray="4 3"/>
+  </g>
+</defs>
+<rect x="1" y="1" width="478" height="334" rx="6" fill="#edf0e4" stroke="#c7d1bd"/>
+<rect x="1" y="1" width="478" height="334" rx="6" fill="url(#grid)"/>
+<use href="#sample" transform="translate(104 127) rotate(-5) scale(.93)"/>
+<use href="#sample" transform="translate(337 127) rotate(4) scale(1.65333)"/>
+<path d="M178 124H210M202 116L210 124L202 132" fill="none" stroke="#143c37" stroke-width="2"/>
+<g font-family="monospace" text-anchor="middle" fill="#143c37">
+<g font-size="14" font-weight="bold">
+<text x="104" y="248">180 mm</text><text x="337" y="248">320 mm</text>
+</g>
+<g font-size="12"><text x="40" y="315">0</text><text x="80" y="315">10</text><text x="120" y="315">20</text><text x="160" y="315">30</text><text x="200" y="315">40</text><text x="240" y="315">50</text><text x="280" y="315">60</text><text x="320" y="315">70</text><text x="360" y="315">80</text><text x="400" y="315">90</text><text x="440" y="315">100</text></g>
+</g>
+<path d="M40 280 H440M40 280v17M44 280v6M48 280v6M52 280v6M56 280v6M60 280v11M64 280v6M68 280v6M72 280v6M76 280v6M80 280v17M84 280v6M88 280v6M92 280v6M96 280v6M100 280v11M104 280v6M108 280v6M112 280v6M116 280v6M120 280v17M124 280v6M128 280v6M132 280v6M136 280v6M140 280v11M144 280v6M148 280v6M152 280v6M156 280v6M160 280v17M164 280v6M168 280v6M172 280v6M176 280v6M180 280v11M184 280v6M188 280v6M192 280v6M196 280v6M200 280v17M204 280v6M208 280v6M212 280v6M216 280v6M220 280v11M224 280v6M228 280v6M232 280v6M236 280v6M240 280v17M244 280v6M248 280v6M252 280v6M256 280v6M260 280v11M264 280v6M268 280v6M272 280v6M276 280v6M280 280v17M284 280v6M288 280v6M292 280v6M296 280v6M300 280v11M304 280v6M308 280v6M312 280v6M316 280v6M320 280v17M324 280v6M328 280v6M332 280v6M336 280v6M340 280v11M344 280v6M348 280v6M352 280v6M356 280v6M360 280v17M364 280v6M368 280v6M372 280v6M376 280v6M380 280v11M384 280v6M388 280v6M392 280v6M396 280v6M400 280v17M404 280v6M408 280v6M412 280v6M416 280v6M420 280v11M424 280v6M428 280v6M432 280v6M436 280v6M440 280v17" stroke="#143c37" fill="none"/>
+</svg>
